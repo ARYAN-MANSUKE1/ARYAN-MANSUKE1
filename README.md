@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-fawn-two-95.vercel.app">🌐 Portfolio</a> ·
+  <a href="https://aryan-innovates-portfolio.vercel.app">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/aryan-mansuke-365105290/">💼 LinkedIn</a> ·
   <a href="mailto:Aryanrich44@gmail.com">✉️ Email</a>
 </p>
@@ -28,9 +28,9 @@
 | **[Pilgrim-pipeline](https://github.com/ARYAN-MANSUKE1/Pilgrim-pipeline)** | End-to-end GenAI pipeline translating &amp; narrating a 1,370-page platform across languages; cut rollout cost ~99% by fixing a call-inflation bug. |
 | **[PrepWise](https://github.com/ARYAN-MANSUKE1/PrepWise)** | AI assistant for hotels &amp; restaurants that predicts footfall, dish demand &amp; sales from daily POS data, factoring in festivals, weather &amp; events. |
 | **[CodeAlpha ML projects](https://github.com/ARYAN-MANSUKE1?tab=repositories)** | Internship ML work — iris classification, unemployment analysis &amp; wine-quality prediction (Jupyter/scikit-learn). |
-| **[Portfolio](https://github.com/ARYAN-MANSUKE1/Portfolio)** | My personal portfolio site (Next.js / TypeScript) — [live ↗](https://portfolio-fawn-two-95.vercel.app) |
+| **[Portfolio](https://github.com/ARYAN-MANSUKE1/Portfolio)** | My personal portfolio site (Next.js / TypeScript) — [live ↗](https://aryan-innovates-portfolio.vercel.app) |
 
-> More detail and case studies on my **[portfolio →](https://portfolio-fawn-two-95.vercel.app)**
+> More detail and case studies on my **[portfolio →](https://aryan-innovates-portfolio.vercel.app)**
 
 ---
 
